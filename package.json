@@ -1,0 +1,23 @@
+{
+  "name": "dsh-Tipsy-Drift",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "description": "酒鬼女神沿窗口边框探头巡游，左键播放拉长压扁动作，右键调速、静止和开关背景音乐。",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YUsaltyfish/dsh-Tipsy-Drift.git"
+  },
+  "engines": { "dsh": "^0.3.0-rc.1" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.png", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-client-ui-conversation"] }
+  }
+}

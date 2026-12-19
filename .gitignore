@@ -1,0 +1,7 @@
+dist/
+*.zip
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+*.log
